@@ -1,0 +1,21 @@
+fecha,producto,categoria,unidades,precio_unitario
+01/10/2026,Silla,Oficina,2,50
+02/10/2026,Mesa,Oficina,1,120
+02/10/2026,Ordenador,Informatica,1,800
+03/10/2026,Ratón,Informatica,3,25
+04/10/2026,Teclado,Informatica,2,45
+05/10/2026,Monitor,Informatica,2,180
+06/10/2026,Impresora,Oficina,1,150
+06/10/2026,Papel A4,Oficina,10,4
+07/10/2026,Bolígrafos,Oficina,5,2
+08/10/2026,Grapadora,Oficina,2,8
+09/10/2026,Portátil,Informatica,1,950
+10/10/2026,Auriculares,Informatica,4,35
+11/10/2026,Disco Duro,Informatica,2,60
+12/10/2026,Alfombrilla,Informatica,3,12
+13/10/2026,Silla Gaming,Oficina,1,210
+14/10/2026,Lámpara,Oficina,2,25
+15/10/2026,Cable HDMI,Informatica,5,10
+15/10/2026,Hub USB,Informatica,2,20
+16/10/2026,Escáner,Oficina,1,110
+17/10/2026,Archivador,Oficina,4,15
